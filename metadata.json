@@ -1,0 +1,7 @@
+{
+  "name": "Video Transcriber AI",
+  "description": "An intelligent tool that leverages the Gemini API to transcribe audio from uploaded video files in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
